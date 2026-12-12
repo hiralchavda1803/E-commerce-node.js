@@ -1,0 +1,223 @@
+/* Main Section */
+
+.sellers {
+    width: 100%;
+    padding-top: 25px;
+    padding-bottom: 40px;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Heading */
+
+.sellers__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 35px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #111111;
+    text-align: center;
+}
+
+.sellers__dot {
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+    background-color: #62b5f2;
+    border-radius: 50%;
+}
+
+/* Slider Wrapper */
+
+.sellers__wrap {
+    position: relative;
+    width: 100%;
+    margin: auto;
+}
+
+/* Slider Track */
+
+.sellers__track {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding-bottom: 5px;
+}
+
+.sellers__track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Product Card */
+
+.sellers .seller-card {
+    display: block;
+    flex: 0 0 calc((100% - 90px) / 4);
+    min-width: 0;
+    text-decoration: none;
+    color: #333333;
+}
+
+/* Product Image */
+
+.sellers .seller-card__img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #f5f5f5;
+    overflow: hidden;
+}
+
+.sellers .seller-card__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.sellers .seller-card:hover .seller-card__img img {
+    transform: scale(1.04);
+}
+
+/* Product Name */
+
+.sellers .seller-card__name {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #777777;
+    margin-top: 28px;
+    margin-bottom: 8px;
+}
+
+/* Product Price */
+
+.sellers .seller-card__price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #111111;
+    margin: 0;
+}
+
+.sellers .seller-card__price del {
+    color: #bcbcbc;
+    font-size: 14px;
+}
+
+.sellers .seller-card__price span {
+    color: #111111;
+}
+
+/* Slider Arrows */
+
+.sellers__arrow {
+    position: absolute;
+    top: 38%;
+    z-index: 5;
+    width: 30px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    color: #111111;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sellers__arrow:hover {
+    color: #62b5f2;
+}
+
+.sellers__arrow--left {
+    left: -30px;
+}
+
+.sellers__arrow--right {
+    right: -30px;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+
+    .sellers {
+        width: 92%;
+    }
+
+    .sellers .seller-card {
+        flex: 0 0 calc((100% - 60px) / 3);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .sellers {
+        width: 92%;
+    }
+
+    .sellers__title {
+        font-size: 14px;
+        gap: 12px;
+        margin-bottom: 25px;
+    }
+
+    .sellers .seller-card {
+        flex: 0 0 calc((100% - 30px) / 2);
+    }
+
+    .sellers .seller-card__name {
+        font-size: 13px;
+        margin-top: 18px;
+    }
+
+    .sellers__arrow--left {
+        left: -18px;
+    }
+
+    .sellers__arrow--right {
+        right: -18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .sellers {
+        width: 90%;
+    }
+
+    .sellers__title {
+        font-size: 11px;
+        letter-spacing: 1px;
+        gap: 8px;
+    }
+
+    .sellers__dot {
+        width: 5px;
+        height: 5px;
+        min-width: 5px;
+    }
+
+    .sellers .seller-card {
+        flex: 0 0 85%;
+    }
+
+    .sellers .seller-card__name {
+        font-size: 13px;
+    }
+
+    .sellers__arrow {
+        font-size: 16px;
+    }
+}

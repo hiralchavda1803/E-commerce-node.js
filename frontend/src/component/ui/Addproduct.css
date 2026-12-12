@@ -1,0 +1,21 @@
+.ap-preview {
+  margin-top: 20px;
+}
+
+.ap-preview label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.ap-preview img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 8px;
+  background: #fff;
+}

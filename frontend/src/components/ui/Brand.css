@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+
+.brand-section {
+    background: #f8f8f8;
+    padding: 85px 60px 80px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Heading */
+
+.brand-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 45px;
+}
+
+.brand-heading h2 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #111;
+    margin: 0;
+}
+
+.brand-heading span {
+    height: 6px;
+    width: 6px;
+    background: #69baf5;
+    border-radius: 50%;
+}
+
+/* Brand Grid */
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    justify-items: center;
+    row-gap: 45px;
+    column-gap: 30px;
+    padding: 5px 0 15px;
+}
+
+.brand-item {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-item img {
+    max-width: 160px;
+    max-height: 55px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.brand-item img:hover {
+    transform: scale(1.08);
+}
+
+/* Button */
+
+.brand-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.brand-button button {
+    background: #70baf0;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.brand-button button:hover {
+    background: #111;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .brand-section {
+        padding: 55px 20px;
+    }
+
+    .brand-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .brand-item img {
+        max-width: 130px;
+        max-height: 50px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .brand-section {
+        padding: 40px 15px;
+    }
+
+    .brand-heading h2 {
+        font-size: 14px;
+    }
+
+    .brand-grid {
+        column-gap: 10px;
+    }
+
+    .brand-item img {
+        max-width: 110px;
+        max-height: 45px;
+    }
+
+    .brand-button button {
+        padding: 13px 30px;
+    }
+}

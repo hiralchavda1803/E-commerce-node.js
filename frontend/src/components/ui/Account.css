@@ -1,0 +1,145 @@
+.account-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+    padding: 50px 7%;
+    gap: 50px;
+    align-items: center;
+}
+
+.account-image {
+    position: relative;
+    height: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.account-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.account-image-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px;
+    color: white;
+    background: linear-gradient(transparent,
+            rgba(0, 0, 0, 0.75));
+}
+
+.account-image-content h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.account-image-content p {
+    font-size: 15px;
+}
+
+.account-form {
+    max-width: 450px;
+    width: 100%;
+    margin: auto;
+}
+
+.account-form h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.account-form>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.account-input {
+    margin-bottom: 20px;
+}
+
+.account-input label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.account-input input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.account-input input:focus {
+    border-color: #69baf5;
+}
+
+.account-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.account-options a,
+.account-register a {
+    color: #69baf5;
+    text-decoration: none;
+}
+
+.account-form button {
+    width: 100%;
+    padding: 13px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.account-form button:hover {
+    background: #69baf5;
+}
+
+.account-register {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.account-register p {
+    display: inline;
+    color: #777;
+    margin-right: 5px;
+}
+
+.account-register a {
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .account-container {
+        grid-template-columns: 1fr;
+        padding: 30px 5%;
+    }
+
+    .account-image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .account-options {
+        flex-wrap: wrap;
+    }
+
+    .account-image-content h2 {
+        font-size: 24px;
+    }
+}

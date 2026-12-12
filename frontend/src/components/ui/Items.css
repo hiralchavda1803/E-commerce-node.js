@@ -1,0 +1,231 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+
+/* Main Section */
+
+.most-viewed {
+    width: 90%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 25px 0 50px;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Heading */
+
+.items-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 130px;
+    margin-bottom: 35px;
+}
+
+.items-heading h2 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: #111111;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.items-heading span {
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+    border-radius: 50%;
+    background: #62b5f2;
+}
+
+/* Slider */
+
+.items-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.items-slider {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.items-slider::-webkit-scrollbar {
+    display: none;
+}
+
+/* Product Card */
+
+.items-card {
+    flex: 0 0 calc((100% - 90px) / 4);
+    min-width: 0;
+    color: #111111;
+}
+
+/* Product Image */
+
+.items-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #f5f5f5;
+    overflow: hidden;
+}
+
+.items-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.items-card:hover .items-image img {
+    transform: scale(1.04);
+}
+
+/* Product Details */
+
+.items-info {
+    padding-top: 28px;
+}
+
+.items-info h3 {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #777777;
+    margin: 0 0 8px;
+}
+
+.items-price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #111111;
+    margin: 0;
+}
+
+.items-price del {
+    color: #bcbcbc;
+    font-size: 14px;
+}
+
+.items-price span {
+    color: #111111;
+}
+
+/* Slider Arrows */
+
+.items-arrow {
+    position: absolute;
+    top: 42%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 30px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    color: #111111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.items-arrow:hover {
+    color: #62b5f2;
+}
+
+.items-left {
+    left: -30px;
+}
+
+.items-right {
+    right: -30px;
+}
+
+/* Tablet */
+
+@media (max-width: 1200px) {
+
+    .most-viewed {
+        width: 92%;
+    }
+
+    .items-card {
+        flex: 0 0 calc((100% - 60px) / 3);
+    }
+
+    .items-heading {
+        gap: 60px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .most-viewed {
+        width: 90%;
+        padding-top: 35px;
+    }
+
+    .items-heading {
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .items-heading h2 {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .items-card {
+        flex: 0 0 calc((100% - 30px) / 2);
+    }
+
+    .items-info {
+        padding-top: 18px;
+    }
+
+    .items-info h3 {
+        font-size: 13px;
+    }
+
+    .items-left {
+        left: -20px;
+    }
+
+    .items-right {
+        right: -20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .items-heading {
+        gap: 10px;
+    }
+
+    .items-heading h2 {
+        font-size: 11px;
+    }
+
+    .items-card {
+        flex: 0 0 85%;
+    }
+
+    .items-info h3 {
+        font-size: 13px;
+    }
+
+    .items-price {
+        font-size: 13px;
+    }
+}
