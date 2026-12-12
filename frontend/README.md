@@ -1,16 +1,139 @@
-# React + Vite
+# 🛍️ E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Full Stack E-Commerce Website built using React.js, Node.js, Express.js and MongoDB.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🖥️ Frontend
+- 🏠 Home Page
+- 🛍️ Collection Page
+- 📦 Catalog Page
+- 🔥 Sale Page
+- 📝 Blog Page
+- ℹ️ About Page
+- 👤 Account Page
+- 🛒 Product Display
+- 🖼️ Product Image Preview
+- 📱 Responsive Design
+- 🔗 React Router Navigation
 
-## React Compiler
+### ⚙️ Admin Panel
+- ➕ Add New Product
+- 📂 Category Selection
+- 🖼️ Product Image URL
+- 💰 Product Price Management
+- 📊 Stock Management
+- 🗄️ Save Product Data in MongoDB
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔧 Backend
+- 🚀 Node.js
+- 🚂 Express.js
+- 🍃 MongoDB Database
+- 🔗 Mongoose
+- 🔐 Admin Management
+- 📂 Category API
+- 📦 Product API
+- 🔄 Frontend and Backend Integration
 
-## Expanding the ESLint configuration
+## 🧰 Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|---|---|
+| ⚛️ React.js | Frontend |
+| 🟢 Node.js | Backend |
+| 🚂 Express.js | API Development |
+| 🍃 MongoDB | Database |
+| 🧩 Mongoose | Database Management |
+| 🔗 Axios | API Connection |
+| 🧭 React Router | Routing |
+| 🎨 Bootstrap | UI Design |
+| 💻 JavaScript | Programming |
+| 🐙 Git & GitHub | Version Control |
+
+## 📁 Project Structure
+
+```text
+E-Commerce/
+│
+├── frontend/
+│   ├── public/
+│   │   └── images/
+│   │
+│   ├── src/
+│   │   ├── admin/
+│   │   │   └── pages/
+│   │   │       └── Addproduct.jsx
+│   │   │
+│   │   ├── components/
+│   │   │   ├── Header.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── HeroSection.jsx
+│   │   │   ├── Categories.jsx
+│   │   │   ├── Deals.jsx
+│   │   │   ├── Gift.jsx
+│   │   │   ├── Sellers.jsx
+│   │   │   ├── Items.jsx
+│   │   │   └── Brand.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── Collection.jsx
+│   │   │   ├── Catalog.jsx
+│   │   │   ├── Sale.jsx
+│   │   │   ├── Blog.jsx
+│   │   │   ├── About.jsx
+│   │   │   └── Account.jsx
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   └── package.json
+│
+├── backend/
+│   ├── server.js
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
+
+
+
+### 3. Frontend Setup
+
+
+cd frontend
+npm install
+npm run dev
+
+
+### 4. Backend Setup
+
+cd backend
+npm install
+npx nodemon server.js
+
+
+
+## 🖼️ Product Management
+
+- Add product details.
+- Select product category.
+- Add product image using Image URL.
+- Set product price.
+- Manage stock quantity.
+- Store product information in MongoDB.
+
+## 🔒 Security
+
+- `.env` file is used for environment variables.
+- `node_modules` is excluded from GitHub.
+- Database credentials should remain private.
+
+
+## 🖼️ Project Screenshots
+
+![img1](frontend/public/img1.png)
+![img2](frontend/public/img2.png)
+![img3](frontend/public/img3.png)
+![img4](frontend/public/img4.png)
