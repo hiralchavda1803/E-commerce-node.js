@@ -137,3 +137,9 @@ npx nodemon server.js
 ![img2](frontend/public/img2.png)
 ![img3](frontend/public/img3.png)
 ![img4](frontend/public/img4.png)
+
+
+## Video 🎥
+
+
+https://drive.google.com/file/d/1qhrZqYgvfO0r9OsgoaaMvg3BPjUpXbd5/view?usp=sharing
